@@ -1,0 +1,957 @@
+
+
+/* =================================
+   FIXORA - PROFESSIONAL WEBSITE
+   STEP 4 - CSS STYLING
+================================= */
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #101B35;
+    --orange: #F47B35;
+    --white: #FFFFFF;
+    --light: #F3F5F9;
+    --text: #475569;
+    --dark: #17233D;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+
+/* 2. HEADER AND NAVIGATION */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--white);
+    box-shadow: 0 3px 18px rgba(0, 0, 0, 0.06);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -1px;
+}
+
+.logo span,
+footer span {
+    color: var(--orange);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--orange);
+}
+
+.header-btn {
+    text-decoration: none;
+    background: var(--navy);
+    color: var(--white);
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.header-btn:hover {
+    background: var(--orange);
+    transform: translateY(-3px);
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 90px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: linear-gradient(120deg, #F3F5F9, #FFFFFF);
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.tagline {
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    color: var(--navy);
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    color: var(--text);
+    font-size: 17px;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: var(--orange);
+    color: var(--white);
+}
+
+.primary-btn:hover {
+    background: var(--navy);
+    transform: translateY(-4px);
+}
+
+.secondary-btn {
+    color: var(--navy);
+    border: 2px solid var(--navy);
+}
+
+.secondary-btn:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.hero-visual {
+    width: 390px;
+    min-height: 330px;
+    padding: 40px 25px;
+    border-radius: 25px;
+    background: var(--navy);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 20px 45px rgba(16, 27, 53, 0.18);
+}
+
+.visual-icon {
+    font-size: 95px;
+    margin-bottom: 20px;
+}
+
+.hero-visual h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.hero-visual p {
+    color: #CBD5E1;
+}
+
+
+/* 4. SERVICES SECTION */
+
+.services-preview {
+    padding: 90px 7%;
+    text-align: center;
+}
+
+.services-preview h2,
+.why-us h2 {
+    font-size: 36px;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.services-preview > p:not(.tagline) {
+    color: var(--text);
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.service-card {
+    padding: 30px 20px;
+    background: var(--white);
+    border: 1px solid #E5EAF1;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(16, 27, 53, 0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--orange);
+    box-shadow: 0 15px 35px rgba(16, 27, 53, 0.12);
+}
+
+.service-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+
+/* 5. WHY CHOOSE US SECTION */
+
+.why-us {
+    padding: 85px 7%;
+    text-align: center;
+    background: var(--light);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.feature-card {
+    background: var(--white);
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(16, 27, 53, 0.05);
+}
+
+.feature-card h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.feature-card p {
+    color: var(--text);
+    font-size: 15px;
+}
+
+
+/* 6. CALL TO ACTION SECTION */
+
+.cta {
+    margin: 80px 7%;
+    padding: 65px 25px;
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #CBD5E1;
+    margin-bottom: 28px;
+}
+
+
+/* 7. FOOTER SECTION */
+
+footer {
+    padding: 45px 7%;
+    background: #0A1225;
+    color: var(--white);
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #CBD5E1;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* 8. TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    header {
+        padding: 15px 4%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 70px 5%;
+        gap: 25px;
+    }
+
+    .hero-visual {
+        width: 320px;
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* 9. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .header-btn {
+        display: inline-block;
+        font-size: 13px;
+        padding: 10px 15px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        min-height: 260px;
+    }
+
+    .services-preview,
+    .why-us {
+        padding: 65px 6%;
+    }
+
+    .services-preview h2,
+    .why-us h2 {
+        font-size: 29px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .cta {
+        margin: 50px 5%;
+        padding: 45px 20px;
+    }
+
+    .cta h2 {
+        font-size: 27px;
+    }
+
+    footer {
+        padding: 35px 5%;
+    }
+}
+
+
+/* 10. SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+}
+
+/* JAVASCRIPT FEATURE STYLES */
+
+/* Dark mode */
+
+body.dark-mode {
+    background: #101827;
+    color: #FFFFFF;
+}
+
+body.dark-mode header,
+body.dark-mode .service-card,
+body.dark-mode .feature-card {
+    background: #1B2940;
+    color: #FFFFFF;
+}
+
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode nav a {
+    color: #FFFFFF;
+}
+
+/* Theme button */
+
+.theme-button,
+.menu-button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #F47B35;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Price estimator */
+
+.price-estimator {
+    padding: 65px 7%;
+    text-align: center;
+    background: #F3F5F9;
+}
+
+.price-estimator select {
+    padding: 14px;
+    width: min(100%, 350px);
+    margin: 20px auto;
+    display: block;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.price-estimator h2,
+.price-estimator h3 {
+    color: #101B35;
+}
+
+.price-note {
+    font-size: 13px;
+    color: #64748B;
+}
+
+/* Mobile menu */
+
+.menu-button {
+    display: none;
+}
+
+@media (max-width: 700px) {
+
+    header {
+        position: relative;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 20px;
+        background: #FFFFFF;
+    }
+
+    header nav.show-menu {
+        display: flex;
+    }
+
+    header nav a {
+        color: #101B35;
+    }
+
+}
+
+/* ==================================
+   STEP 6 - MULTI PAGE STYLING
+================================== */
+
+/* PAGE HERO */
+
+.page-hero {
+    padding: 75px 7%;
+    text-align: center;
+    background: linear-gradient(120deg, #F3F5F9, #FFFFFF);
+}
+
+.page-hero h1 {
+    color: #101B35;
+    font-size: clamp(32px, 5vw, 52px);
+    margin-bottom: 15px;
+}
+
+.page-hero h1 span {
+    color: #F47B35;
+}
+
+.page-hero > p:last-child {
+    color: #475569;
+}
+
+
+/* ABOUT PAGE */
+
+.about-content {
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2,
+.about-values h2,
+.all-services h2,
+.contact-section h2,
+.contact-message h2,
+.faq-section h2 {
+    color: #101B35;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-text > p:not(.tagline) {
+    color: #475569;
+    margin-bottom: 18px;
+}
+
+.about-visual {
+    flex: 1;
+    min-height: 280px;
+    background: #101B35;
+    color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.about-visual h2 {
+    margin-bottom: 10px;
+}
+
+.about-visual p {
+    color: #CBD5E1;
+}
+
+.about-values,
+.all-services {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.about-values {
+    background: #F3F5F9;
+}
+
+
+/* SERVICES PAGE */
+
+.all-services .service-card {
+    text-align: center;
+}
+
+.all-services .service-card h3 {
+    margin-bottom: 12px;
+}
+
+.all-services .service-card .primary-btn {
+    margin-top: 15px;
+}
+
+
+/* CONTACT PAGE */
+
+.contact-section {
+    padding: 80px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info {
+    padding: 20px 0;
+}
+
+.contact-detail {
+    margin-top: 30px;
+}
+
+.contact-detail h3 {
+    color: #101B35;
+    margin-bottom: 8px;
+}
+
+.contact-detail p {
+    color: #475569;
+}
+
+.contact-form-box {
+    padding: 35px;
+    background: #F3F5F9;
+    border-radius: 18px;
+}
+
+.contact-form-box form,
+.contact-message form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form-box label,
+.contact-message label {
+    font-weight: 600;
+    color: #101B35;
+}
+
+.contact-form-box input,
+.contact-form-box select,
+.contact-message input,
+.contact-message textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.contact-form-box input:focus,
+.contact-form-box select:focus,
+.contact-message input:focus,
+.contact-message textarea:focus {
+    outline: 2px solid #F47B35;
+    border-color: transparent;
+}
+
+.contact-form-box button,
+.contact-message button {
+    margin-top: 15px;
+    cursor: pointer;
+    border: none;
+    font-size: 15px;
+}
+
+.contact-message {
+    max-width: 750px;
+    margin: 0 auto 80px;
+    padding: 40px;
+    background: #F3F5F9;
+    border-radius: 18px;
+}
+
+.contact-message textarea {
+    resize: vertical;
+}
+
+
+/* FAQ PAGE */
+
+.faq-section {
+    max-width: 850px;
+    margin: auto;
+    padding: 80px 25px;
+}
+
+.faq-section > .tagline,
+.faq-section > h2 {
+    text-align: center;
+}
+
+.faq-item {
+    margin-top: 18px;
+    border: 1px solid #E5EAF1;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 20px;
+    background: white;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+    color: #101B35;
+    cursor: pointer;
+}
+
+.faq-question:hover {
+    color: #F47B35;
+}
+
+.faq-question span {
+    color: #F47B35;
+    font-size: 23px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    color: #475569;
+}
+
+.faq-answer.faq-open {
+    display: block;
+}
+
+
+/* DARK MODE FOR ADDITIONAL PAGES */
+
+body.dark-mode .page-hero,
+body.dark-mode .about-values,
+body.dark-mode .contact-form-box,
+body.dark-mode .contact-message {
+    background: #1B2940;
+}
+
+body.dark-mode .page-hero h1,
+body.dark-mode .page-hero > p:last-child,
+body.dark-mode .about-text h2,
+body.dark-mode .about-values h2,
+body.dark-mode .all-services h2,
+body.dark-mode .contact-section h2,
+body.dark-mode .contact-message h2,
+body.dark-mode .faq-section h2 {
+    color: white;
+}
+
+body.dark-mode .about-text > p:not(.tagline),
+body.dark-mode .contact-detail p {
+    color: #CBD5E1;
+}
+
+body.dark-mode .contact-detail h3 {
+    color: white;
+}
+
+body.dark-mode .faq-item,
+body.dark-mode .faq-question {
+    background: #1B2940;
+    color: white;
+    border-color: #334155;
+}
+
+body.dark-mode .faq-answer {
+    color: #CBD5E1;
+}
+
+
+/* TABLET AND MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .about-content {
+        flex-direction: column;
+        padding: 55px 6%;
+    }
+
+    .about-visual {
+        width: 100%;
+    }
+
+    .about-values,
+    .all-services {
+        padding: 55px 6%;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+        gap: 30px;
+    }
+
+    .contact-form-box,
+    .contact-message {
+        padding: 25px 18px;
+    }
+
+    .contact-message {
+        margin: 0 6% 55px;
+    }
+
+    .page-hero {
+        padding: 55px 6%;
+    }
+
+    .faq-section {
+        padding: 55px 6%;
+    }
+
+    .faq-question {
+        font-size: 14px;
+        padding: 17px;
+    }
+
+}
+.hero-image {
+    width: 100%;
+    max-width: 450px;
+    height: 420px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(16, 27, 53, 0.18);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* FIXORA Hero Image Design */
+
+.hero-image {
+    width: 100%;
+    max-width: 450px;
+    height: 420px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(16, 27, 53, 0.18);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* SERVICE CARD IMAGES */
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* HERO IMAGE */
+
+.hero-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 25px;
+    display: block;
+}
